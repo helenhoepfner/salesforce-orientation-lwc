@@ -1,0 +1,18 @@
+<template>
+    <lightning-card title="Orientation Status" icon-name="standard:campaign">
+        <div class="slds-p-around_medium slds-align_absolute-center">
+            <template if:true={isLoading}>
+                <lightning-spinner alternative-text="Loading..." size="small"></lightning-spinner>
+            </template>
+
+            <template if:false={isLoading}>
+                <div class="badge-wrapper">
+                    <span class={badgeClass}>{statusLabel}</span>
+                    <p class="slds-text-body_small slds-m-top_small attended-count">
+                        {attendedCount} Orientation Session(s) Attended
+                    </p>
+                </div>
+            </template>
+        </div>
+    </lightning-card>
+</template>
